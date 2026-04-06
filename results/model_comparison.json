@@ -1,0 +1,73 @@
+{
+  "models": [
+    {
+      "binary_accuracy": 0.8771929824561403,
+      "binary_f1": 0.8,
+      "binary_auc_roc": 0.966931216931217,
+      "severity_accuracy": 0.5714285714285714,
+      "severity_weighted_f1": 0.5494505494505495,
+      "model": "BiLSTM",
+      "trainable_params": 606020,
+      "best_epoch": 10,
+      "training_time_s": 54.0
+    },
+    {
+      "binary_accuracy": 0.8596491228070176,
+      "binary_f1": 0.7777777777777778,
+      "binary_auc_roc": 0.9378306878306879,
+      "severity_accuracy": 0.7857142857142857,
+      "severity_weighted_f1": 0.7252747252747253,
+      "model": "1D-CNN",
+      "trainable_params": 577028,
+      "best_epoch": 8,
+      "training_time_s": 23.3
+    },
+    {
+      "model": "MLP",
+      "binary_accuracy": 0.8771929824561403,
+      "binary_f1": 0.8108108108108109,
+      "binary_auc_roc": 0.9563492063492063,
+      "trainable_params": 132420,
+      "best_epoch": 13,
+      "training_time_s": 0.8,
+      "severity_accuracy": 0.6428571428571429,
+      "severity_weighted_f1": 0.6153846153846155
+    },
+    {
+      "model": "random_forest",
+      "binary_accuracy": 0.8596491228070176,
+      "binary_f1": 0.7777777777777778,
+      "binary_auc_roc": 0.9603174603174603,
+      "severity_accuracy": 0.6428571428571429,
+      "severity_weighted_f1": 0.6380952380952382,
+      "training_time_s": 0.8,
+      "trainable_params": "N/A",
+      "best_epoch": "N/A"
+    },
+    {
+      "model": "xgboost",
+      "binary_accuracy": 0.8596491228070176,
+      "binary_f1": 0.7777777777777778,
+      "binary_auc_roc": 0.9801587301587301,
+      "severity_accuracy": 0.7142857142857143,
+      "severity_weighted_f1": 0.7130488559059988,
+      "training_time_s": 0.9,
+      "trainable_params": "N/A",
+      "best_epoch": "N/A"
+    },
+    {
+      "model": "svm",
+      "binary_accuracy": 0.8070175438596491,
+      "binary_f1": 0.7027027027027027,
+      "binary_auc_roc": 0.917989417989418,
+      "severity_accuracy": 0.7142857142857143,
+      "severity_weighted_f1": 0.7130488559059988,
+      "training_time_s": 0.0,
+      "trainable_params": "N/A",
+      "best_epoch": "N/A"
+    }
+  ],
+  "best_binary_model": "MLP",
+  "best_severity_model": "1D-CNN",
+  "total_time_minutes": 1.4
+}

@@ -1,0 +1,45 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data & dataset files (exclude to avoid plagiarism)
+data/
+videos/
+processed/
+
+# Trained models (too large for GitHub)
+models/
+
+# Results videos (large files)
+results/*.mp4
+
+# Generated reports
+*.docx
+*.pdf
+
+# Claude config
+.claude/
+
+# Misc
+*.log
+.env

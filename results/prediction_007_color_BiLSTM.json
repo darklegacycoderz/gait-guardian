@@ -1,0 +1,22 @@
+{
+  "model": "BiLSTM",
+  "video": "007_color.mp4",
+  "total_frames": 272,
+  "inference_time_ms": 5.6,
+  "has_tabular_features": true,
+  "binary_prediction": {
+    "label": "Normal",
+    "confidence": 0.9844,
+    "abnormal_probability": 0.0156
+  },
+  "severity_prediction": {
+    "class": 0,
+    "label": "Normal (0)",
+    "confidence": 0.9788,
+    "all_probabilities": {
+      "Normal (0)": 0.9788,
+      "Mild-Moderate (1)": 0.021,
+      "Significant-Severe (2)": 0.0001
+    }
+  }
+}

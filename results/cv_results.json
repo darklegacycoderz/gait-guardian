@@ -1,0 +1,45 @@
+{
+  "n_folds": 5,
+  "binary_accuracy_mean": 0.892972972972973,
+  "binary_accuracy_std": 0.02426164764531429,
+  "severity_accuracy_mean": 0.7611111111111112,
+  "severity_accuracy_std": 0.0875771265024136,
+  "best_fold": 3,
+  "fold_results": [
+    {
+      "fold": 1,
+      "val_loss": 0.8362953470150629,
+      "val_bin_acc": 0.92,
+      "val_sev_acc": 0.7222222222222222,
+      "epochs_trained": 18
+    },
+    {
+      "fold": 2,
+      "val_loss": 1.0556074090798695,
+      "val_bin_acc": 0.8933333333333333,
+      "val_sev_acc": 0.625,
+      "epochs_trained": 17
+    },
+    {
+      "fold": 3,
+      "val_loss": 0.646467081507047,
+      "val_bin_acc": 0.92,
+      "val_sev_acc": 0.8333333333333334,
+      "epochs_trained": 35
+    },
+    {
+      "fold": 4,
+      "val_loss": 0.8801624035835266,
+      "val_bin_acc": 0.8666666666666667,
+      "val_sev_acc": 0.875,
+      "epochs_trained": 19
+    },
+    {
+      "fold": 5,
+      "val_loss": 0.6816944310794005,
+      "val_bin_acc": 0.8648648648648649,
+      "val_sev_acc": 0.75,
+      "epochs_trained": 34
+    }
+  ]
+}

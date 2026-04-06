@@ -1,0 +1,171 @@
+[
+  {
+    "model": "BiLSTM",
+    "video": "061_color.mp4",
+    "total_frames": 2109,
+    "inference_time_ms": 2.5,
+    "has_tabular_features": true,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.9995,
+      "abnormal_probability": 0.9995,
+      "calibrated_confidence": 0.9991,
+      "calibrated_abnormal_probability": 0.9991
+    },
+    "severity_prediction": {
+      "class": 2,
+      "label": "Significant-Severe (2)",
+      "confidence": 0.8584,
+      "calibrated_class": 2,
+      "calibrated_label": "Significant-Severe (2)",
+      "calibrated_confidence": 0.9054,
+      "all_probabilities": {
+        "Normal (0)": 0.0046,
+        "Mild-Moderate (1)": 0.137,
+        "Significant-Severe (2)": 0.8584
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.0014,
+        "Mild-Moderate (1)": 0.0932,
+        "Significant-Severe (2)": 0.9054
+      }
+    }
+  },
+  {
+    "model": "1D-CNN",
+    "error": "Error(s) in loading state_dict for GaitCNN1D:\n\tMissing key(s) in state_dict: \"conv_layers.9.block.0.weight\", \"conv_layers.9.block.0.bias\", \"conv_layers.9.block.1.weight\", \"conv_layers.9.block.1.bias\", \"conv_layers.9.block.1.running_mean\", \"conv_layers.9.block.1.running_var\". \n\tsize mismatch for conv_layers.7.block.0.weight: copying a param with shape torch.Size([128, 256, 3]) from checkpoint, the shape in current model is torch.Size([256, 256, 3]).\n\tsize mismatch for conv_layers.7.block.0.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256]).\n\tsize mismatch for conv_layers.7.block.1.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256]).\n\tsize mismatch for conv_layers.7.block.1.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256]).\n\tsize mismatch for conv_layers.7.block.1.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256]).\n\tsize mismatch for conv_layers.7.block.1.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256])."
+  },
+  {
+    "model": "MLP",
+    "video": "061_color.mp4",
+    "total_frames": 2109,
+    "inference_time_ms": 0.0,
+    "has_tabular_features": true,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.9872,
+      "abnormal_probability": 0.9872,
+      "calibrated_confidence": 0.9972,
+      "calibrated_abnormal_probability": 0.9972
+    },
+    "severity_prediction": {
+      "class": 2,
+      "label": "Significant-Severe (2)",
+      "confidence": 0.9723,
+      "calibrated_class": 2,
+      "calibrated_label": "Significant-Severe (2)",
+      "calibrated_confidence": 0.9995,
+      "all_probabilities": {
+        "Normal (0)": 0.0124,
+        "Mild-Moderate (1)": 0.0153,
+        "Significant-Severe (2)": 0.9723
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.0002,
+        "Mild-Moderate (1)": 0.0003,
+        "Significant-Severe (2)": 0.9995
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "video": "061_color.mp4",
+    "total_frames": 2109,
+    "inference_time_ms": 48.4,
+    "has_tabular_features": true,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.7826,
+      "abnormal_probability": 0.7826,
+      "calibrated_confidence": 1.0,
+      "calibrated_abnormal_probability": 1.0
+    },
+    "severity_prediction": {
+      "class": 2,
+      "label": "Significant-Severe (2)",
+      "confidence": 0.4647,
+      "calibrated_class": 2,
+      "calibrated_label": "Significant-Severe (2)",
+      "calibrated_confidence": 1.0,
+      "all_probabilities": {
+        "Normal (0)": 0.1912,
+        "Mild-Moderate (1)": 0.3441,
+        "Significant-Severe (2)": 0.4647
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.0,
+        "Mild-Moderate (1)": 0.0,
+        "Significant-Severe (2)": 1.0
+      }
+    }
+  },
+  {
+    "model": "xgboost",
+    "video": "061_color.mp4",
+    "total_frames": 2109,
+    "inference_time_ms": 0.0,
+    "has_tabular_features": true,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.9274,
+      "abnormal_probability": 0.9274,
+      "calibrated_confidence": 1.0,
+      "calibrated_abnormal_probability": 1.0
+    },
+    "severity_prediction": {
+      "class": 2,
+      "label": "Significant-Severe (2)",
+      "confidence": 0.7319,
+      "calibrated_class": 2,
+      "calibrated_label": "Significant-Severe (2)",
+      "calibrated_confidence": 0.6269,
+      "all_probabilities": {
+        "Normal (0)": 0.2102,
+        "Mild-Moderate (1)": 0.0579,
+        "Significant-Severe (2)": 0.7319
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.3731,
+        "Mild-Moderate (1)": 0.0,
+        "Significant-Severe (2)": 0.6269
+      }
+    }
+  },
+  {
+    "model": "svm",
+    "video": "061_color.mp4",
+    "total_frames": 2109,
+    "inference_time_ms": 0.0,
+    "has_tabular_features": true,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.6539,
+      "abnormal_probability": 0.6539,
+      "calibrated_confidence": 0.6,
+      "calibrated_abnormal_probability": 0.6
+    },
+    "severity_prediction": {
+      "class": 2,
+      "label": "Significant-Severe (2)",
+      "confidence": 0.6315,
+      "calibrated_class": 0,
+      "calibrated_label": "Normal (0)",
+      "calibrated_confidence": 0.7197,
+      "all_probabilities": {
+        "Normal (0)": 0.1636,
+        "Mild-Moderate (1)": 0.2049,
+        "Significant-Severe (2)": 0.6315
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.7197,
+        "Mild-Moderate (1)": 0.2797,
+        "Significant-Severe (2)": 0.0006
+      }
+    }
+  }
+]

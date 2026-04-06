@@ -1,0 +1,21 @@
+{
+  "model": "xgboost",
+  "video": "000_color.mp4",
+  "total_frames": 454,
+  "inference_time_ms": 5.5,
+  "binary_prediction": {
+    "label": "Normal",
+    "confidence": 0.8113,
+    "abnormal_probability": 0.1887
+  },
+  "severity_prediction": {
+    "class": 0,
+    "label": "Normal (0)",
+    "confidence": 0.8087,
+    "all_probabilities": {
+      "Normal (0)": 0.8087,
+      "Mild-Moderate (1)": 0.0785,
+      "Significant-Severe (2)": 0.1127
+    }
+  }
+}

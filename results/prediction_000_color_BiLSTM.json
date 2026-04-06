@@ -1,0 +1,33 @@
+{
+  "model": "BiLSTM",
+  "video": "000_color.mp4",
+  "total_frames": 454,
+  "inference_time_ms": 2.0,
+  "has_tabular_features": false,
+  "is_calibrated": true,
+  "binary_prediction": {
+    "label": "Normal",
+    "confidence": 0.7144,
+    "abnormal_probability": 0.2856,
+    "calibrated_confidence": 0.6996,
+    "calibrated_abnormal_probability": 0.3004
+  },
+  "severity_prediction": {
+    "class": 0,
+    "label": "Normal (0)",
+    "confidence": 0.5377,
+    "calibrated_class": 0,
+    "calibrated_label": "Normal (0)",
+    "calibrated_confidence": 0.5542,
+    "all_probabilities": {
+      "Normal (0)": 0.5377,
+      "Mild-Moderate (1)": 0.4443,
+      "Significant-Severe (2)": 0.018
+    },
+    "calibrated_probabilities": {
+      "Normal (0)": 0.5542,
+      "Mild-Moderate (1)": 0.4375,
+      "Significant-Severe (2)": 0.0082
+    }
+  }
+}

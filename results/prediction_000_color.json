@@ -1,0 +1,20 @@
+{
+  "video": "000_color.mp4",
+  "total_frames": 454,
+  "binary_prediction": {
+    "label": "Normal",
+    "confidence": 0.6957,
+    "abnormal_probability": 0.3043
+  },
+  "severity_prediction": {
+    "class": 1,
+    "label": "Mild-Moderate (1)",
+    "confidence": 0.6363,
+    "all_probabilities": {
+      "Normal (0)": 0.3585,
+      "Mild-Moderate (1)": 0.6363,
+      "Significant-Severe (2)": 0.0052
+    }
+  },
+  "note": "Tabular gait features were not available for this video. Prediction is based on keypoint sequences only."
+}

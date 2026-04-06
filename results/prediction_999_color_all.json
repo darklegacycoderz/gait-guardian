@@ -1,0 +1,171 @@
+[
+  {
+    "model": "BiLSTM",
+    "video": "999_color.mp4",
+    "total_frames": 653,
+    "inference_time_ms": 2.0,
+    "has_tabular_features": false,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Normal",
+      "confidence": 0.739,
+      "abnormal_probability": 0.261,
+      "calibrated_confidence": 0.723,
+      "calibrated_abnormal_probability": 0.277
+    },
+    "severity_prediction": {
+      "class": 0,
+      "label": "Normal (0)",
+      "confidence": 0.5463,
+      "calibrated_class": 0,
+      "calibrated_label": "Normal (0)",
+      "calibrated_confidence": 0.5617,
+      "all_probabilities": {
+        "Normal (0)": 0.5463,
+        "Mild-Moderate (1)": 0.4441,
+        "Significant-Severe (2)": 0.0096
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.5617,
+        "Mild-Moderate (1)": 0.4346,
+        "Significant-Severe (2)": 0.0037
+      }
+    }
+  },
+  {
+    "model": "1D-CNN",
+    "error": "Could not find matching architecture for 1D-CNN checkpoint. The saved weights don't match any known hyperparameter configuration."
+  },
+  {
+    "model": "MLP",
+    "video": "999_color.mp4",
+    "total_frames": 653,
+    "inference_time_ms": 0.0,
+    "has_tabular_features": false,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.5365,
+      "abnormal_probability": 0.5365,
+      "calibrated_confidence": 0.549,
+      "calibrated_abnormal_probability": 0.549
+    },
+    "severity_prediction": {
+      "class": 1,
+      "label": "Mild-Moderate (1)",
+      "confidence": 0.8481,
+      "calibrated_class": 1,
+      "calibrated_label": "Mild-Moderate (1)",
+      "calibrated_confidence": 0.9823,
+      "all_probabilities": {
+        "Normal (0)": 0.0776,
+        "Mild-Moderate (1)": 0.8481,
+        "Significant-Severe (2)": 0.0744
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.0092,
+        "Mild-Moderate (1)": 0.9823,
+        "Significant-Severe (2)": 0.0085
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "video": "999_color.mp4",
+    "total_frames": 653,
+    "inference_time_ms": 39.7,
+    "has_tabular_features": false,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Normal",
+      "confidence": 0.6648,
+      "abnormal_probability": 0.3352,
+      "calibrated_confidence": 0.875,
+      "calibrated_abnormal_probability": 0.125
+    },
+    "severity_prediction": {
+      "class": 1,
+      "label": "Mild-Moderate (1)",
+      "confidence": 0.5459,
+      "calibrated_class": 0,
+      "calibrated_label": "Normal (0)",
+      "calibrated_confidence": 0.655,
+      "all_probabilities": {
+        "Normal (0)": 0.3995,
+        "Mild-Moderate (1)": 0.5459,
+        "Significant-Severe (2)": 0.0546
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.655,
+        "Mild-Moderate (1)": 0.345,
+        "Significant-Severe (2)": 0.0
+      }
+    }
+  },
+  {
+    "model": "xgboost",
+    "video": "999_color.mp4",
+    "total_frames": 653,
+    "inference_time_ms": 1.0,
+    "has_tabular_features": false,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Normal",
+      "confidence": 0.9847,
+      "abnormal_probability": 0.0153,
+      "calibrated_confidence": 0.9333,
+      "calibrated_abnormal_probability": 0.0667
+    },
+    "severity_prediction": {
+      "class": 0,
+      "label": "Normal (0)",
+      "confidence": 0.798,
+      "calibrated_class": 0,
+      "calibrated_label": "Normal (0)",
+      "calibrated_confidence": 1.0,
+      "all_probabilities": {
+        "Normal (0)": 0.798,
+        "Mild-Moderate (1)": 0.1788,
+        "Significant-Severe (2)": 0.0233
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 1.0,
+        "Mild-Moderate (1)": 0.0,
+        "Significant-Severe (2)": 0.0
+      }
+    }
+  },
+  {
+    "model": "svm",
+    "video": "999_color.mp4",
+    "total_frames": 653,
+    "inference_time_ms": 0.0,
+    "has_tabular_features": false,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.5869,
+      "abnormal_probability": 0.5869,
+      "calibrated_confidence": 0.6,
+      "calibrated_abnormal_probability": 0.6
+    },
+    "severity_prediction": {
+      "class": 2,
+      "label": "Significant-Severe (2)",
+      "confidence": 0.6314,
+      "calibrated_class": 0,
+      "calibrated_label": "Normal (0)",
+      "calibrated_confidence": 0.72,
+      "all_probabilities": {
+        "Normal (0)": 0.1637,
+        "Mild-Moderate (1)": 0.205,
+        "Significant-Severe (2)": 0.6314
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.72,
+        "Mild-Moderate (1)": 0.28,
+        "Significant-Severe (2)": 0.0
+      }
+    }
+  }
+]

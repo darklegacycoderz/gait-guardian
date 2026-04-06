@@ -1,0 +1,101 @@
+{
+  "num_validation_samples": 56,
+  "models": [
+    {
+      "model": "BiLSTM",
+      "binary": {
+        "ece_before": 0.044991,
+        "ece_after": 0.0498,
+        "improvement": -0.004809,
+        "method": "temperature_scaling",
+        "temperature": 1.0846667347363272
+      },
+      "severity": {
+        "ece_before": 0.20495,
+        "ece_after": 0.180033,
+        "improvement": 0.024917,
+        "method": "temperature_scaling",
+        "temperature": 0.8071319088845572
+      }
+    },
+    {
+      "model": "1D-CNN",
+      "binary": {
+        "ece_before": 0.066398,
+        "ece_after": 0.0468,
+        "improvement": 0.019599,
+        "method": "temperature_scaling",
+        "temperature": 1.081206060807581
+      },
+      "severity": {
+        "ece_before": 0.139345,
+        "ece_after": 0.099308,
+        "improvement": 0.040037,
+        "method": "temperature_scaling",
+        "temperature": 0.5863138267549703
+      }
+    },
+    {
+      "model": "MLP",
+      "binary": {
+        "ece_before": 0.06332,
+        "ece_after": 0.062012,
+        "improvement": 0.001308,
+        "method": "temperature_scaling",
+        "temperature": 0.742238112116396
+      },
+      "severity": {
+        "ece_before": 0.176942,
+        "ece_after": 0.113956,
+        "improvement": 0.062986,
+        "method": "temperature_scaling",
+        "temperature": 0.5121476006898424
+      }
+    },
+    {
+      "model": "random_forest",
+      "binary": {
+        "ece_before": 0.061225,
+        "ece_after": 0.0,
+        "improvement": 0.061225,
+        "method": "isotonic_regression"
+      },
+      "severity": {
+        "ece_before": 0.24444,
+        "ece_after": 0.024793,
+        "improvement": 0.219647,
+        "method": "isotonic_regression"
+      }
+    },
+    {
+      "model": "xgboost",
+      "binary": {
+        "ece_before": 0.057142,
+        "ece_after": 0.0,
+        "improvement": 0.057142,
+        "method": "isotonic_regression"
+      },
+      "severity": {
+        "ece_before": 0.142973,
+        "ece_after": 0.010626,
+        "improvement": 0.132347,
+        "method": "isotonic_regression"
+      }
+    },
+    {
+      "model": "svm",
+      "binary": {
+        "ece_before": 0.052574,
+        "ece_after": 0.0,
+        "improvement": 0.052574,
+        "method": "isotonic_regression"
+      },
+      "severity": {
+        "ece_before": 0.243572,
+        "ece_after": 0.130386,
+        "improvement": 0.113186,
+        "method": "isotonic_regression"
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "model": "BiLSTM",
+    "video": "043_color.mp4",
+    "total_frames": 1388,
+    "inference_time_ms": 2.0,
+    "has_tabular_features": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.9997,
+      "abnormal_probability": 0.9997
+    },
+    "severity_prediction": {
+      "class": 2,
+      "label": "Significant-Severe (2)",
+      "confidence": 0.558,
+      "all_probabilities": {
+        "Normal (0)": 0.0051,
+        "Mild-Moderate (1)": 0.4369,
+        "Significant-Severe (2)": 0.558
+      }
+    }
+  },
+  {
+    "model": "1D-CNN",
+    "video": "043_color.mp4",
+    "total_frames": 1388,
+    "inference_time_ms": 1.0,
+    "has_tabular_features": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.9368,
+      "abnormal_probability": 0.9368
+    },
+    "severity_prediction": {
+      "class": 1,
+      "label": "Mild-Moderate (1)",
+      "confidence": 0.7052,
+      "all_probabilities": {
+        "Normal (0)": 0.1267,
+        "Mild-Moderate (1)": 0.7052,
+        "Significant-Severe (2)": 0.1681
+      }
+    }
+  },
+  {
+    "model": "MLP",
+    "video": "043_color.mp4",
+    "total_frames": 1388,
+    "inference_time_ms": 1.3,
+    "has_tabular_features": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.9873,
+      "abnormal_probability": 0.9873
+    },
+    "severity_prediction": {
+      "class": 1,
+      "label": "Mild-Moderate (1)",
+      "confidence": 0.9608,
+      "all_probabilities": {
+        "Normal (0)": 0.0194,
+        "Mild-Moderate (1)": 0.9608,
+        "Significant-Severe (2)": 0.0198
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "video": "043_color.mp4",
+    "total_frames": 1388,
+    "inference_time_ms": 57.8,
+    "has_tabular_features": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.8071,
+      "abnormal_probability": 0.8071
+    },
+    "severity_prediction": {
+      "class": 1,
+      "label": "Mild-Moderate (1)",
+      "confidence": 0.476,
+      "all_probabilities": {
+        "Normal (0)": 0.147,
+        "Mild-Moderate (1)": 0.476,
+        "Significant-Severe (2)": 0.377
+      }
+    }
+  },
+  {
+    "model": "xgboost",
+    "video": "043_color.mp4",
+    "total_frames": 1388,
+    "inference_time_ms": 2.0,
+    "has_tabular_features": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.9213,
+      "abnormal_probability": 0.9213
+    },
+    "severity_prediction": {
+      "class": 1,
+      "label": "Mild-Moderate (1)",
+      "confidence": 0.694,
+      "all_probabilities": {
+        "Normal (0)": 0.2276,
+        "Mild-Moderate (1)": 0.694,
+        "Significant-Severe (2)": 0.0784
+      }
+    }
+  },
+  {
+    "model": "svm",
+    "video": "043_color.mp4",
+    "total_frames": 1388,
+    "inference_time_ms": 0.0,
+    "has_tabular_features": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.7052,
+      "abnormal_probability": 0.7052
+    },
+    "severity_prediction": {
+      "class": 2,
+      "label": "Significant-Severe (2)",
+      "confidence": 0.6313,
+      "all_probabilities": {
+        "Normal (0)": 0.1637,
+        "Mild-Moderate (1)": 0.205,
+        "Significant-Severe (2)": 0.6313
+      }
+    }
+  }
+]

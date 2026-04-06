@@ -1,0 +1,7 @@
+{
+  "binary_accuracy": 0.8771929824561403,
+  "binary_f1": 0.8205128205128205,
+  "binary_auc_roc": 0.9470899470899471,
+  "severity_accuracy": 0.6428571428571429,
+  "severity_weighted_f1": 0.6337662337662338
+}

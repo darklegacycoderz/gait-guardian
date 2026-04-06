@@ -1,0 +1,62 @@
+[
+  {
+    "variant": "Full Model",
+    "binary_accuracy": 0.8947,
+    "binary_f1": 0.85,
+    "binary_auc_roc": 0.9537,
+    "severity_accuracy": 0.7143,
+    "severity_f1": 0.7117,
+    "trainable_params": 606020,
+    "epochs_trained": 28
+  },
+  {
+    "variant": "- Tabular Features",
+    "binary_accuracy": 0.8421,
+    "binary_f1": 0.7907,
+    "binary_auc_roc": 0.877,
+    "severity_accuracy": 0.3571,
+    "severity_f1": 0.3232,
+    "trainable_params": 604612,
+    "epochs_trained": 50
+  },
+  {
+    "variant": "- Augmentation",
+    "binary_accuracy": 0.9123,
+    "binary_f1": 0.8649,
+    "binary_auc_roc": 0.963,
+    "severity_accuracy": 0.5714,
+    "severity_f1": 0.5495,
+    "trainable_params": 606020,
+    "epochs_trained": 31
+  },
+  {
+    "variant": "- Bidirectional",
+    "binary_accuracy": 0.8947,
+    "binary_f1": 0.8333,
+    "binary_auc_roc": 0.9735,
+    "severity_accuracy": 0.6429,
+    "severity_f1": 0.6109,
+    "trainable_params": 242500,
+    "epochs_trained": 26
+  },
+  {
+    "variant": "- Deep (1 layer)",
+    "binary_accuracy": 0.8772,
+    "binary_f1": 0.8205,
+    "binary_auc_roc": 0.9048,
+    "severity_accuracy": 0.5714,
+    "severity_f1": 0.5495,
+    "trainable_params": 210756,
+    "epochs_trained": 23
+  },
+  {
+    "variant": "- Class Weighting",
+    "binary_accuracy": 0.8947,
+    "binary_f1": 0.8333,
+    "binary_auc_roc": 0.9775,
+    "severity_accuracy": 0.7143,
+    "severity_f1": 0.7143,
+    "trainable_params": 606020,
+    "epochs_trained": 23
+  }
+]

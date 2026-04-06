@@ -1,0 +1,309 @@
+{
+  "architectural_ablation": {
+    "BiLSTM": [
+      {
+        "binary_accuracy": 0.8947,
+        "binary_f1": 0.85,
+        "binary_auc_roc": 0.9537,
+        "severity_accuracy": 0.7143,
+        "severity_f1": 0.7117,
+        "variant": "Full Model"
+      },
+      {
+        "binary_accuracy": 0.8421,
+        "binary_f1": 0.7907,
+        "binary_auc_roc": 0.877,
+        "severity_accuracy": 0.3571,
+        "severity_f1": 0.3232,
+        "variant": "- Tabular"
+      },
+      {
+        "binary_accuracy": 0.9123,
+        "binary_f1": 0.8649,
+        "binary_auc_roc": 0.963,
+        "severity_accuracy": 0.5714,
+        "severity_f1": 0.5495,
+        "variant": "- Augmentation"
+      },
+      {
+        "binary_accuracy": 0.8947,
+        "binary_f1": 0.8333,
+        "binary_auc_roc": 0.9735,
+        "severity_accuracy": 0.6429,
+        "severity_f1": 0.6109,
+        "variant": "- Bidirectional"
+      },
+      {
+        "binary_accuracy": 0.8772,
+        "binary_f1": 0.8205,
+        "binary_auc_roc": 0.9048,
+        "severity_accuracy": 0.5714,
+        "severity_f1": 0.5495,
+        "variant": "- Deep (1 layer)"
+      },
+      {
+        "binary_accuracy": 0.8947,
+        "binary_f1": 0.8333,
+        "binary_auc_roc": 0.9775,
+        "severity_accuracy": 0.7143,
+        "severity_f1": 0.7143,
+        "variant": "- Class Weighting"
+      }
+    ],
+    "1D-CNN": [
+      {
+        "binary_accuracy": 0.8596,
+        "binary_f1": 0.7778,
+        "binary_auc_roc": 0.9497,
+        "severity_accuracy": 0.7143,
+        "severity_f1": 0.7143,
+        "variant": "Full Model"
+      },
+      {
+        "binary_accuracy": 0.8772,
+        "binary_f1": 0.8,
+        "binary_auc_roc": 0.9815,
+        "severity_accuracy": 0.7143,
+        "severity_f1": 0.7106,
+        "variant": "- Tabular"
+      },
+      {
+        "binary_accuracy": 0.8772,
+        "binary_f1": 0.8108,
+        "binary_auc_roc": 0.9788,
+        "severity_accuracy": 0.6429,
+        "severity_f1": 0.6209,
+        "variant": "- Augmentation"
+      },
+      {
+        "binary_accuracy": 0.8596,
+        "binary_f1": 0.7647,
+        "binary_auc_roc": 0.9735,
+        "severity_accuracy": 0.5714,
+        "severity_f1": 0.5071,
+        "variant": "- Class Weighting"
+      }
+    ],
+    "MLP": [
+      {
+        "binary_accuracy": 0.8772,
+        "binary_f1": 0.8108,
+        "binary_auc_roc": 0.9683,
+        "severity_accuracy": 0.7143,
+        "severity_f1": 0.7143,
+        "variant": "Full (256-128-64)"
+      },
+      {
+        "binary_accuracy": 0.8772,
+        "binary_f1": 0.8108,
+        "binary_auc_roc": 0.9683,
+        "severity_accuracy": 0.5714,
+        "severity_f1": 0.5582,
+        "variant": "Shallow (128-64)"
+      },
+      {
+        "binary_accuracy": 0.8772,
+        "binary_f1": 0.8293,
+        "binary_auc_roc": 0.918,
+        "severity_accuracy": 0.6429,
+        "severity_f1": 0.6469,
+        "variant": "Deep (512-256-128-64)"
+      },
+      {
+        "binary_accuracy": 0.8596,
+        "binary_f1": 0.8,
+        "binary_auc_roc": 0.9603,
+        "severity_accuracy": 0.7857,
+        "severity_f1": 0.7831,
+        "variant": "No Dropout"
+      },
+      {
+        "binary_accuracy": 0.8421,
+        "binary_f1": 0.7568,
+        "binary_auc_roc": 0.9616,
+        "severity_accuracy": 0.7857,
+        "severity_f1": 0.7831,
+        "variant": "High Dropout (0.5)"
+      }
+    ]
+  },
+  "feature_ablation": {
+    "MLP": {
+      "All Features": {
+        "binary_accuracy": 0.8772,
+        "binary_f1": 0.8108,
+        "binary_auc_roc": 0.9683,
+        "severity_accuracy": 0.7143,
+        "severity_f1": 0.7143
+      },
+      "- Tabular": {
+        "binary_accuracy": 0.8596,
+        "binary_f1": 0.7778,
+        "binary_auc_roc": 0.9299,
+        "severity_accuracy": 0.4286,
+        "severity_f1": 0.4066
+      },
+      "- Velocity Stats": {
+        "binary_accuracy": 0.8772,
+        "binary_f1": 0.8108,
+        "binary_auc_roc": 0.9497,
+        "severity_accuracy": 0.5714,
+        "severity_f1": 0.5582
+      },
+      "- Acceleration Stats": {
+        "binary_accuracy": 0.8947,
+        "binary_f1": 0.8421,
+        "binary_auc_roc": 0.955,
+        "severity_accuracy": 0.7857,
+        "severity_f1": 0.7831
+      },
+      "- Upper Body KP": {
+        "binary_accuracy": 0.8772,
+        "binary_f1": 0.8372,
+        "binary_auc_roc": 0.9392,
+        "severity_accuracy": 0.7143,
+        "severity_f1": 0.7095
+      },
+      "- Lower Body KP": {
+        "binary_accuracy": 0.8947,
+        "binary_f1": 0.8421,
+        "binary_auc_roc": 0.9497,
+        "severity_accuracy": 0.6429,
+        "severity_f1": 0.6154
+      }
+    },
+    "random_forest": {
+      "All Features": {
+        "binary_accuracy": 0.8596491228070176,
+        "binary_f1": 0.7777777777777778,
+        "binary_auc_roc": 0.9603174603174603,
+        "severity_accuracy": 0.6428571428571429,
+        "severity_f1": 0.6380952380952382
+      },
+      "- Tabular": {
+        "binary_accuracy": 0.8596491228070176,
+        "binary_f1": 0.7777777777777778,
+        "binary_auc_roc": 0.9576719576719577,
+        "severity_accuracy": 0.6428571428571429,
+        "severity_f1": 0.6380952380952382
+      },
+      "- Velocity Stats": {
+        "binary_accuracy": 0.8421052631578947,
+        "binary_f1": 0.7428571428571429,
+        "binary_auc_roc": 0.962962962962963,
+        "severity_accuracy": 0.6428571428571429,
+        "severity_f1": 0.6380952380952382
+      },
+      "- Acceleration Stats": {
+        "binary_accuracy": 0.8596491228070176,
+        "binary_f1": 0.7777777777777778,
+        "binary_auc_roc": 0.9616402116402116,
+        "severity_accuracy": 0.7142857142857143,
+        "severity_f1": 0.7130488559059988
+      },
+      "- Upper Body KP": {
+        "binary_accuracy": 0.8596491228070176,
+        "binary_f1": 0.7777777777777778,
+        "binary_auc_roc": 0.9629629629629629,
+        "severity_accuracy": 0.7857142857142857,
+        "severity_f1": 0.7831168831168831
+      },
+      "- Lower Body KP": {
+        "binary_accuracy": 0.8245614035087719,
+        "binary_f1": 0.7058823529411765,
+        "binary_auc_roc": 0.9457671957671958,
+        "severity_accuracy": 0.5714285714285714,
+        "severity_f1": 0.5739022881880025
+      }
+    },
+    "xgboost": {
+      "All Features": {
+        "binary_accuracy": 0.8596491228070176,
+        "binary_f1": 0.7777777777777778,
+        "binary_auc_roc": 0.9801587301587301,
+        "severity_accuracy": 0.7142857142857143,
+        "severity_f1": 0.7130488559059988
+      },
+      "- Tabular": {
+        "binary_accuracy": 0.8596491228070176,
+        "binary_f1": 0.7777777777777778,
+        "binary_auc_roc": 0.9748677248677248,
+        "severity_accuracy": 0.6428571428571429,
+        "severity_f1": 0.6380952380952382
+      },
+      "- Velocity Stats": {
+        "binary_accuracy": 0.8245614035087719,
+        "binary_f1": 0.7058823529411765,
+        "binary_auc_roc": 0.9775132275132274,
+        "severity_accuracy": 0.7142857142857143,
+        "severity_f1": 0.7130488559059988
+      },
+      "- Acceleration Stats": {
+        "binary_accuracy": 0.8596491228070176,
+        "binary_f1": 0.7777777777777778,
+        "binary_auc_roc": 0.9854497354497354,
+        "severity_accuracy": 0.6428571428571429,
+        "severity_f1": 0.6446886446886447
+      },
+      "- Upper Body KP": {
+        "binary_accuracy": 0.8771929824561403,
+        "binary_f1": 0.8108108108108109,
+        "binary_auc_roc": 0.9814814814814814,
+        "severity_accuracy": 0.8571428571428571,
+        "severity_f1": 0.8571428571428571
+      },
+      "- Lower Body KP": {
+        "binary_accuracy": 0.8596491228070176,
+        "binary_f1": 0.7777777777777778,
+        "binary_auc_roc": 0.9775132275132276,
+        "severity_accuracy": 0.5714285714285714,
+        "severity_f1": 0.5523809523809524
+      }
+    },
+    "svm": {
+      "All Features": {
+        "binary_accuracy": 0.8070175438596491,
+        "binary_f1": 0.7027027027027027,
+        "binary_auc_roc": 0.917989417989418,
+        "severity_accuracy": 0.7142857142857143,
+        "severity_f1": 0.7130488559059988
+      },
+      "- Tabular": {
+        "binary_accuracy": 0.7894736842105263,
+        "binary_f1": 0.6666666666666666,
+        "binary_auc_roc": 0.9087301587301588,
+        "severity_accuracy": 0.7142857142857143,
+        "severity_f1": 0.7130488559059988
+      },
+      "- Velocity Stats": {
+        "binary_accuracy": 0.7719298245614035,
+        "binary_f1": 0.6285714285714286,
+        "binary_auc_roc": 0.9259259259259259,
+        "severity_accuracy": 0.7142857142857143,
+        "severity_f1": 0.7130488559059988
+      },
+      "- Acceleration Stats": {
+        "binary_accuracy": 0.8070175438596491,
+        "binary_f1": 0.7027027027027027,
+        "binary_auc_roc": 0.9113756613756614,
+        "severity_accuracy": 0.7142857142857143,
+        "severity_f1": 0.7130488559059988
+      },
+      "- Upper Body KP": {
+        "binary_accuracy": 0.8245614035087719,
+        "binary_f1": 0.7222222222222222,
+        "binary_auc_roc": 0.917989417989418,
+        "severity_accuracy": 0.6428571428571429,
+        "severity_f1": 0.6346938775510205
+      },
+      "- Lower Body KP": {
+        "binary_accuracy": 0.8771929824561403,
+        "binary_f1": 0.8,
+        "binary_auc_roc": 0.9378306878306878,
+        "severity_accuracy": 0.6428571428571429,
+        "severity_f1": 0.6446886446886447
+      }
+    }
+  },
+  "total_time_minutes": 6.8
+}

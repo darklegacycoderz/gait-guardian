@@ -1,0 +1,171 @@
+[
+  {
+    "model": "BiLSTM",
+    "video": "000_color.mp4",
+    "total_frames": 454,
+    "inference_time_ms": 3.0,
+    "has_tabular_features": false,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Normal",
+      "confidence": 0.7144,
+      "abnormal_probability": 0.2856,
+      "calibrated_confidence": 0.6996,
+      "calibrated_abnormal_probability": 0.3004
+    },
+    "severity_prediction": {
+      "class": 0,
+      "label": "Normal (0)",
+      "confidence": 0.5377,
+      "calibrated_class": 0,
+      "calibrated_label": "Normal (0)",
+      "calibrated_confidence": 0.5542,
+      "all_probabilities": {
+        "Normal (0)": 0.5377,
+        "Mild-Moderate (1)": 0.4443,
+        "Significant-Severe (2)": 0.018
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.5542,
+        "Mild-Moderate (1)": 0.4375,
+        "Significant-Severe (2)": 0.0082
+      }
+    }
+  },
+  {
+    "model": "1D-CNN",
+    "error": "Error(s) in loading state_dict for GaitCNN1D:\n\tMissing key(s) in state_dict: \"conv_layers.9.block.0.weight\", \"conv_layers.9.block.0.bias\", \"conv_layers.9.block.1.weight\", \"conv_layers.9.block.1.bias\", \"conv_layers.9.block.1.running_mean\", \"conv_layers.9.block.1.running_var\". \n\tsize mismatch for conv_layers.7.block.0.weight: copying a param with shape torch.Size([128, 256, 3]) from checkpoint, the shape in current model is torch.Size([256, 256, 3]).\n\tsize mismatch for conv_layers.7.block.0.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256]).\n\tsize mismatch for conv_layers.7.block.1.weight: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256]).\n\tsize mismatch for conv_layers.7.block.1.bias: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256]).\n\tsize mismatch for conv_layers.7.block.1.running_mean: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256]).\n\tsize mismatch for conv_layers.7.block.1.running_var: copying a param with shape torch.Size([128]) from checkpoint, the shape in current model is torch.Size([256])."
+  },
+  {
+    "model": "MLP",
+    "video": "000_color.mp4",
+    "total_frames": 454,
+    "inference_time_ms": 0.6,
+    "has_tabular_features": false,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.9441,
+      "abnormal_probability": 0.9441,
+      "calibrated_confidence": 0.9783,
+      "calibrated_abnormal_probability": 0.9783
+    },
+    "severity_prediction": {
+      "class": 1,
+      "label": "Mild-Moderate (1)",
+      "confidence": 0.8423,
+      "calibrated_class": 1,
+      "calibrated_label": "Mild-Moderate (1)",
+      "calibrated_confidence": 0.9654,
+      "all_probabilities": {
+        "Normal (0)": 0.0046,
+        "Mild-Moderate (1)": 0.8423,
+        "Significant-Severe (2)": 0.1531
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.0,
+        "Mild-Moderate (1)": 0.9654,
+        "Significant-Severe (2)": 0.0346
+      }
+    }
+  },
+  {
+    "model": "random_forest",
+    "video": "000_color.mp4",
+    "total_frames": 454,
+    "inference_time_ms": 64.1,
+    "has_tabular_features": false,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.5922,
+      "abnormal_probability": 0.5922,
+      "calibrated_confidence": 0.7356,
+      "calibrated_abnormal_probability": 0.7356
+    },
+    "severity_prediction": {
+      "class": 1,
+      "label": "Mild-Moderate (1)",
+      "confidence": 0.4678,
+      "calibrated_class": 0,
+      "calibrated_label": "Normal (0)",
+      "calibrated_confidence": 1.0,
+      "all_probabilities": {
+        "Normal (0)": 0.3069,
+        "Mild-Moderate (1)": 0.4678,
+        "Significant-Severe (2)": 0.2253
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 1.0,
+        "Mild-Moderate (1)": 0.0,
+        "Significant-Severe (2)": 0.0
+      }
+    }
+  },
+  {
+    "model": "xgboost",
+    "video": "000_color.mp4",
+    "total_frames": 454,
+    "inference_time_ms": 2.5,
+    "has_tabular_features": false,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Normal",
+      "confidence": 0.8113,
+      "abnormal_probability": 0.1887,
+      "calibrated_confidence": 0.8571,
+      "calibrated_abnormal_probability": 0.1429
+    },
+    "severity_prediction": {
+      "class": 0,
+      "label": "Normal (0)",
+      "confidence": 0.8087,
+      "calibrated_class": 0,
+      "calibrated_label": "Normal (0)",
+      "calibrated_confidence": 1.0,
+      "all_probabilities": {
+        "Normal (0)": 0.8087,
+        "Mild-Moderate (1)": 0.0785,
+        "Significant-Severe (2)": 0.1127
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 1.0,
+        "Mild-Moderate (1)": 0.0,
+        "Significant-Severe (2)": 0.0
+      }
+    }
+  },
+  {
+    "model": "svm",
+    "video": "000_color.mp4",
+    "total_frames": 454,
+    "inference_time_ms": 0.0,
+    "has_tabular_features": false,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Abnormal",
+      "confidence": 0.6429,
+      "abnormal_probability": 0.6429,
+      "calibrated_confidence": 0.6,
+      "calibrated_abnormal_probability": 0.6
+    },
+    "severity_prediction": {
+      "class": 2,
+      "label": "Significant-Severe (2)",
+      "confidence": 0.6315,
+      "calibrated_class": 0,
+      "calibrated_label": "Normal (0)",
+      "calibrated_confidence": 0.72,
+      "all_probabilities": {
+        "Normal (0)": 0.1636,
+        "Mild-Moderate (1)": 0.2049,
+        "Significant-Severe (2)": 0.6315
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.72,
+        "Mild-Moderate (1)": 0.28,
+        "Significant-Severe (2)": 0.0
+      }
+    }
+  }
+]

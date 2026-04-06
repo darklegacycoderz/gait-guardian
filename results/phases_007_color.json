@@ -1,0 +1,80 @@
+{
+  "video": "007_color.mp4",
+  "fps": 30.0,
+  "total_frames": 272,
+  "prediction": {
+    "model": "BiLSTM",
+    "video": "007_color.mp4",
+    "total_frames": 272,
+    "inference_time_ms": 5.4,
+    "has_tabular_features": true,
+    "is_calibrated": true,
+    "binary_prediction": {
+      "label": "Normal",
+      "confidence": 0.9844,
+      "abnormal_probability": 0.0156,
+      "calibrated_confidence": 0.9785,
+      "calibrated_abnormal_probability": 0.0215
+    },
+    "severity_prediction": {
+      "class": 0,
+      "label": "Normal (0)",
+      "confidence": 0.9788,
+      "calibrated_class": 0,
+      "calibrated_label": "Normal (0)",
+      "calibrated_confidence": 0.9915,
+      "all_probabilities": {
+        "Normal (0)": 0.9788,
+        "Mild-Moderate (1)": 0.021,
+        "Significant-Severe (2)": 0.0001
+      },
+      "calibrated_probabilities": {
+        "Normal (0)": 0.9915,
+        "Mild-Moderate (1)": 0.0085,
+        "Significant-Severe (2)": 0.0
+      }
+    }
+  },
+  "phases": [
+    {
+      "phase": 1,
+      "name": "P1: Sit-to-Stand",
+      "start_frame": 0,
+      "end_frame": 10,
+      "duration_frames": 11,
+      "duration_sec": 0.37
+    },
+    {
+      "phase": 2,
+      "name": "P2: Walking Out",
+      "start_frame": 11,
+      "end_frame": 120,
+      "duration_frames": 110,
+      "duration_sec": 3.67
+    },
+    {
+      "phase": 3,
+      "name": "P3: Turning",
+      "start_frame": 121,
+      "end_frame": 142,
+      "duration_frames": 22,
+      "duration_sec": 0.73
+    },
+    {
+      "phase": 4,
+      "name": "P4: Walking Back",
+      "start_frame": 143,
+      "end_frame": 247,
+      "duration_frames": 105,
+      "duration_sec": 3.5
+    },
+    {
+      "phase": 5,
+      "name": "P5: Turn-to-Sit",
+      "start_frame": 248,
+      "end_frame": 271,
+      "duration_frames": 24,
+      "duration_sec": 0.8
+    }
+  ]
+}
